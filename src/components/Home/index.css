@@ -1,0 +1,39 @@
+.sqimg {
+  height: 300px;
+}
+
+.sqh {
+  font-size: 25px;
+  color: #0ea5e9;
+  font-weight: 500;
+}
+
+.sqp {
+  font-size: 22px;
+  color: #475569;
+}
+
+.sqb {
+  background-color: #0ea5e9;
+  color: #f8fafc;
+  font-size: 15px;
+  padding: 15px 20px 15px 20px;
+  border: 0px solid;
+  border-radius: 10px;
+  font-family: 'Roboto';
+  width: 150px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.warning-info-container {
+  display: flex;
+}
+
+.warning-icon{
+  height: 50px;
+}
+
+.warning-text{
+  font-size: 20px;
+}

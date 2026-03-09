@@ -1,0 +1,95 @@
+.defs {
+  width: 35%;
+  background-color: #cbd5e1;
+  color: #334155;
+  border: 0px solid;
+  border-radius: 10px;
+  font-size: 18px;
+  list-style-position: inside;
+  padding: 15px 20px 15px 20px;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+
+.opt {
+  background-color: #1c944b;
+  color: #f8fafc;
+}
+
+.nopt {
+  background-color: #bf2626;
+  color: #f8fafc;
+}
+
+.oimg {
+  margin: 0px;
+}
+
+.option-list-item {
+  list-style-type: none;
+  margin-bottom: 12px;
+}
+
+/* Default & Image Button Styles */
+.option-button {
+  background-color: #ffffff;
+  border: 1px solid #d7dfe9;
+  border-radius: 8px;
+  padding: 12px 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Status Highlighting - EXACT COLORS REQUIRED */
+.correct-option {
+  background-color: #1c944b !important;
+  color: #ffffff;
+  border: none;
+}
+
+.wrong-option {
+  background-color: #bf2626 !important;
+  color: #ffffff;
+  border: none;
+}
+
+/* Image Options Layout */
+.image {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.option-image {
+  width: 100px;
+  height: 100px;
+}
+
+/* Single Select (Radio) Styles */
+.single-select-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.radio-input {
+  margin-right: 12px;
+  width: 18px;
+  height: 18px;
+}
+
+.radio-label {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #475569;
+}
+
+.status-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}

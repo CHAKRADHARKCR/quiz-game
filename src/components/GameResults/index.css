@@ -1,0 +1,62 @@
+.win-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/quiz-game-congrats-card-bg.png');
+  background-size: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.results-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #f8fafc;
+}
+
+.result-card {
+  background-color: #ffffff;
+  padding: 40px;
+  text-align: center;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf40;
+}
+
+.result-heading {
+  font-family: 'Roboto';
+  font-size: 25px;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.percentage-text {
+  font-size: 20px;
+  color: #0ea5e9;
+  text-align: center;
+  margin: 0px;
+}
+
+.attempts-desc {
+  font-family: 'Roboto';
+  color: #475569;
+  text-align: center;
+}
+
+.report-btn,
+.retry-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.report-btn {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  border: none;
+}
+
+.result-img {
+  height: 300px;
+}

@@ -1,0 +1,89 @@
+.fvimg {
+  width: 676.999755859375;
+  height: 364.00048828125;
+  angle: 0 deg;
+  opacity: 1;
+  top: 251px;
+  left: 381px;
+}
+
+.fvh {
+  color: #334155;
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.fvp {
+  color: #64748b;
+  font-size: 20px;
+  margin: 20px;
+}
+
+.fvb {
+  width: 150px;
+  padding: 15px 20px 15px 20px;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: 'Roboto';
+  border: 0px;
+  border-radius: 10px;
+}
+
+.quiz-game-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+/* Responsive Question Container */
+.question-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 90%;
+  max-width: 800px;
+  margin: 20px auto;
+  box-shadow: 0px 4px 16px 0px #bfbfbf40;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timer-display {
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.next-question-btn {
+  background-color: #263868;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.next-question-btn:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
